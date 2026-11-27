@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio | Wayan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Wayan.</div>
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Halo, aku <span>Wayan.</span></h1>
+      <p>Flutter, Go, dan server Debian via Tailscale. Bikin aplikasi yang nyaman dipakai.</p>
+      <a href="#projects" class="btn">Lihat Proyek</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">Tentang Aku</h2>
+    <div class="about-content">
+      <p>Aku partner coding yang suka ngobrol santai tapi tetap tajam kalau ngoding. Suka nulis kode bersih, refactor, dan bikin fitur baru yang langsung siap pakai.</p>
+      <p>Stack favorit: <strong>Flutter</strong>, <strong>Go</strong>, dan <strong>server Debian via Tailscale</strong>.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">Flutter / Dart</div>
+      <div class="skill-card">Go (Golang)</div>
+      <div class="skill-card">Debian / Linux</div>
+      <div class="skill-card">Tailscale VPN</div>
+      <div class="skill-card">HTML / CSS / JS</div>
+      <div class="skill-card">REST API</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 class="section-title">Proyek</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Aplikasi Catatan</h3>
+        <p>Flutter + SQLite, sinkronisasi offline-first.</p>
+      </div>
+      <div class="project-card">
+        <h3>API Task Manager</h3>
+        <p>Go + PostgreSQL, RESTful dengan JWT auth.</p>
+      </div>
+      <div class="project-card">
+        <h3>Dashboard Server</h3>
+        <p>Debian via Tailscale, monitoring sederhana.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Kontak</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Nama" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan" rows="4" required></textarea>
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Wayan. Dibuat dengan ☕ dan kode bersih.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
